@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SVG House</title>
+</head>
+<body>
+
+<h1>My SVG House</h1>
+
+<svg viewBox ="0 0 400 300" style = border:1px solid black;>
+
+
+  <!-- Sky -->
+  <rect x="0" y="0" width="400" height="300" fill="lightblue"/>
+
+  <!-- Grass -->
+  <rect x="0" y="200" width="400" height="100" fill="darkgreen"/>
+
+  <!-- House body -->
+  <rect x="100" y="120" width="200" height="100" fill="white"/>
+
+  <!--Chimney-->
+  <rect x="120" y="70" width="30" height="50" fill="purple"/>
+  
+  <!-- Roof -->
+  <polygon points="100,120 200,60 300,120" fill="purple"/>
+
+  <!-- Door -->
+  <rect x="179" y="160" width="40" height="60" fill="purple"/>
+
+  
+
+  <!-- Windows (grouped) -->
+  <g fill="pink" stroke="pink">
+    <rect x="120" y="140" width="30" height="60"/>
+    <rect x="250" y="140" width="30" height="60"/>
+  </g>
+  <!--DoorKnob-->
+  
+   <ellipse cx="210" cy="190" rx="4" ry="4" fill="silver"/> 
+
+  <!-- Sun -->
+  <circle cx="50" cy="50" r="30" fill="yellow" stroke="yellow"/>
+  
+
+  <!-- Driveway -->
+  <line x1="200" y1="220" x2="200" y2="300" stroke="gray" stroke-width="140"/>
+
+<path d="M200 230 C260 220 30 280 240 300" stroke="pink" stroke-width="15" fill="none" stroke-linecap="butt"/>
+
+  <!-- Text -->
+  <text x="130" y="20" font-size="20">Mumba's House</text>
+
+</svg>
+
+</body>
+</html>
